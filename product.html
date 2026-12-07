@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pulse Glove | Next-Gen Wearables</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300..600;1,9..40,300..500&family=League+Gothic:wdth@75..100&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="product.css" />
+</head>
+<body>
+  <header class="bar">
+    <a class="logo" href="index.html" aria-label="Home"><i></i><i></i><i></i><i></i></a>
+    <nav aria-label="Main">
+      <a href="product.html" aria-current="page">Products</a><a href="#tech">Technology</a><a href="#reviews">Community</a><a href="#faq">Support</a>
+    </nav>
+    <a class="pill" href="#buy">Buy now</a>
+  </header>
+
+  <main>
+    <!-- product hero -->
+    <section class="pdp" id="buy">
+      <div class="gallery">
+        <div class="disc" aria-hidden="true"></div>
+        <img class="glove" src="glove.png" alt="Red smart-wearable glove with a glowing thread streaming from the wrist module" />
+        <ul class="hotspots" aria-hidden="true">
+          <li style="--x:27%;--y:62%"><b>Wrist module</b></li>
+          <li style="--x:72%;--y:60%"><b>Filament stream</b></li>
+          <li style="--x:50%;--y:30%"><b>Grip-mesh weave</b></li>
+        </ul>
+      </div>
+
+      <div class="info">
+        <p class="eyebrow">NEXT-GEN · SERIES 1</p>
+        <h1>Pulse Glove</h1>
+        <p class="lede">A featherweight smart glove with a wrist-mounted module, haptic feedback and a full day of battery. Technology that moves with you.</p>
+
+        <div class="price"><strong>$249</strong><span>or $21/mo for 12 months</span></div>
+
+        <form class="opts" onsubmit="return false">
+          <fieldset>
+            <legend>Colour</legend>
+            <label class="sw"><input type="radio" name="c" checked /><i style="--c:#c30f1e"></i><span>Crimson</span></label>
+            <label class="sw"><input type="radio" name="c" /><i style="--c:#1d1d22"></i><span>Onyx</span></label>
+            <label class="sw"><input type="radio" name="c" /><i style="--c:#e8d8c8"></i><span>Bone</span></label>
+          </fieldset>
+          <fieldset>
+            <legend>Size <a href="#faq">Size guide</a></legend>
+            <div class="sizes">
+              <label><input type="radio" name="s" /><span>S</span></label>
+              <label><input type="radio" name="s" /><span>M</span></label>
+              <label><input type="radio" name="s" checked /><span>L</span></label>
+              <label><input type="radio" name="s" /><span>XL</span></label>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>Hand</legend>
+            <div class="sizes wide">
+              <label><input type="radio" name="h" checked /><span>Left</span></label>
+              <label><input type="radio" name="h" /><span>Right</span></label>
+            </div>
+          </fieldset>
+          <button class="add" id="add" type="submit">Add to bag
+            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </button>
+        </form>
+
+        <ul class="perks">
+          <li>Free 2-day shipping</li><li>30-day returns</li><li>2-year warranty</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- highlights -->
+    <section class="band" id="tech">
+      <div class="wrap">
+        <p class="eyebrow">WHY IT MOVES</p>
+        <h2>Built for every motion</h2>
+        <div class="cards">
+          <article><span class="ico"><svg viewBox="0 0 24 24"><path d="M13 3 5 13.5h6L10 21l8-10.5h-6L13 3Z"/></svg></span><h3>Lightweight design</h3><p>Just 38 g with a seamless knit shell that disappears on the hand.</p></article>
+          <article><span class="ico"><svg viewBox="0 0 24 24"><path d="m12 4 8 4-8 4-8-4 8-4Z"/><path d="m4 12 8 4 8-4"/><path d="m4 16 8 4 8-4"/></svg></span><h3>Smart performance</h3><p>Per-finger motion sensing at 400 Hz with on-module gesture processing.</p></article>
+          <article><span class="ico"><svg viewBox="0 0 24 24"><path d="M4 9c2-2 4-2 6 0s4 2 6 0 3-1.5 4-1"/><path d="M4 14c2-2 4-2 6 0s4 2 6 0 3-1.5 4-1"/><path d="M4 19c2-2 4-2 6 0s4 2 6 0 3-1.5 4-1"/></svg></span><h3>All-day comfort</h3><p>Breathable, moisture-wicking fabric tested over 16-hour wear sessions.</p></article>
+          <article><span class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 7v5l3 2"/></svg></span><h3>3-day battery</h3><p>Charges to full in 40 minutes over magnetic USB-C.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- specs -->
+    <section class="wrap specs">
+      <div>
+        <p class="eyebrow">SPECS</p>
+        <h2>The details</h2>
+      </div>
+      <dl>
+        <div><dt>Weight</dt><dd>38 g (size L)</dd></div>
+        <div><dt>Sensors</dt><dd>9-axis IMU, flex sensors on each finger</dd></div>
+        <div><dt>Haptics</dt><dd>5 linear resonant actuators</dd></div>
+        <div><dt>Battery</dt><dd>Up to 72 hours, 40-min fast charge</dd></div>
+        <div><dt>Connectivity</dt><dd>Bluetooth 5.4, USB-C</dd></div>
+        <div><dt>Water resistance</dt><dd>IP67 module, washable shell</dd></div>
+        <div><dt>In the box</dt><dd>Glove, magnetic charger, travel pouch</dd></div>
+      </dl>
+    </section>
+
+    <!-- reviews -->
+    <section class="band" id="reviews">
+      <div class="wrap">
+        <p class="eyebrow">COMMUNITY</p>
+        <h2>What wearers say</h2>
+        <div class="cards three">
+          <blockquote><p>I forgot I had it on by lunch. The haptics are subtle but precise.</p><footer>Aarav S. · Verified buyer</footer></blockquote>
+          <blockquote><p>Setup took two minutes and the gestures worked straight away.</p><footer>Meera K. · Verified buyer</footer></blockquote>
+          <blockquote><p>Looks incredible, and the battery really does last days.</p><footer>Daniel R. · Verified buyer</footer></blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- faq -->
+    <section class="wrap faq" id="faq">
+      <p class="eyebrow">SUPPORT</p>
+      <h2>Questions</h2>
+      <details><summary>How do I choose a size?</summary><p>Measure around your palm just below the knuckles. S: under 17 cm, M: 17–19 cm, L: 19–21 cm, XL: over 21 cm.</p></details>
+      <details><summary>Is it washable?</summary><p>Yes. Remove the module, then machine wash the shell cold on a gentle cycle and air dry.</p></details>
+      <details><summary>Which devices does it work with?</summary><p>Any phone or computer with Bluetooth 5.0 or newer, on iOS, Android, macOS, Windows and Linux.</p></details>
+      <details><summary>What is the return policy?</summary><p>Return it within 30 days for a full refund, no questions asked.</p></details>
+    </section>
+
+    <section class="closer">
+      <h2>Technology that moves with you.</h2>
+      <a class="add inline" href="#buy">Get the Pulse Glove
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <span>© 2026 Next-Gen Wearables</span>
+    <span><a href="#">Privacy</a><a href="#">Terms</a><a href="#">Contact</a></span>
+  </footer>
+
+  <script>
+    document.getElementById("add").addEventListener("click", function () {
+      var b = this, t = b.firstChild;
+      t.textContent = "Added to bag ";
+      setTimeout(function () { t.textContent = "Add to bag "; }, 1800);
+    });
+  </script>
+</body>
+</html>
