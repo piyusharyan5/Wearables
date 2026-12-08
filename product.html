@@ -13,7 +13,7 @@
   <header class="bar">
     <a class="logo" href="index.html" aria-label="Home"><i></i><i></i><i></i><i></i></a>
     <nav aria-label="Main">
-      <a href="product.html" aria-current="page">Products</a><a href="#tech">Technology</a><a href="#reviews">Community</a><a href="#faq">Support</a>
+      <a href="product.html" aria-current="page">Products</a><a href="#collection">Collection</a><a href="#tech">Technology</a><a href="#reviews">Community</a><a href="#faq">Support</a>
     </nav>
     <a class="pill" href="#buy">Buy now</a>
   </header>
@@ -69,6 +69,70 @@
         <ul class="perks">
           <li>Free 2-day shipping</li><li>30-day returns</li><li>2-year warranty</li>
         </ul>
+      </div>
+    </section>
+
+    <!-- collection -->
+    <section class="collection" id="collection">
+      <div class="wrap">
+        <p class="eyebrow">THE COLLECTION</p>
+        <h2>Pendants and chains</h2>
+        <div class="items">
+        <article class="item">
+          <div class="item-img"><img src="img/spider-crest.jpg" alt="Spider Crest Pendant" loading="lazy" /></div>
+          <div class="item-body">
+            <p class="item-tag">18k gold finish · Ruby red stones</p>
+            <h3>Spider Crest Pendant</h3>
+            <p class="item-desc">A bold arachnid emblem set in pavé white stones over deep red, framed in polished gold. Comes on a thick Cuban chain.</p>
+            <div class="item-foot"><strong>$189</strong><button type="button" class="mini" data-add>Add to bag</button></div>
+          </div>
+        </article>
+        <article class="item">
+          <div class="item-img"><img src="img/hedgehog-quartet.jpg" alt="Hedgehog Quartet Set" loading="lazy" /></div>
+          <div class="item-body">
+            <p class="item-tag">Four mini pendants · Multi-colour stones</p>
+            <h3>Hedgehog Quartet Set</h3>
+            <p class="item-desc">Four collectible head pendants in sapphire blue, ruby red, sunshine yellow and onyx black, each with its own diamond-set bail. Wear one or stack them all.</p>
+            <div class="item-foot"><strong>$329</strong><button type="button" class="mini" data-add>Add to bag</button></div>
+          </div>
+        </article>
+        <article class="item">
+          <div class="item-img"><img src="img/shadow-figure.jpg" alt="Midnight Runner Pendant" loading="lazy" /></div>
+          <div class="item-body">
+            <p class="item-tag">Gunmetal finish · Black and red stones</p>
+            <h3>Midnight Runner Pendant</h3>
+            <p class="item-desc">A full-figure pendant hand-set with black and ruby stones, white-gloved details and gold cuff accents, hanging from a gunmetal Cuban chain.</p>
+            <div class="item-foot"><strong>$219</strong><button type="button" class="mini" data-add>Add to bag</button></div>
+          </div>
+        </article>
+        <article class="item">
+          <div class="item-img"><img src="img/ghost-grin.jpg" alt="Ghost Grin Pendant" loading="lazy" /></div>
+          <div class="item-body">
+            <p class="item-tag">Gunmetal finish · Amethyst purple stones</p>
+            <h3>Ghost Grin Pendant</h3>
+            <p class="item-desc">A mischievous spiky grin in amethyst-toned stones with glowing red eyes and a white-stone smile. Dark chain, high contrast, big attitude.</p>
+            <div class="item-foot"><strong>$169</strong><button type="button" class="mini" data-add>Add to bag</button></div>
+          </div>
+        </article>
+        <article class="item">
+          <div class="item-img"><img src="img/sky-monk.jpg" alt="Sky Monk Pendant" loading="lazy" /></div>
+          <div class="item-body">
+            <p class="item-tag">Iced Cuban chain · Opal-tone stones</p>
+            <h3>Sky Monk Pendant</h3>
+            <p class="item-desc">A calm, sculpted face with a bold white arrow across the brow, covered in shimmering opal-toned stones on a fully iced Cuban chain.</p>
+            <div class="item-foot"><strong>$259</strong><button type="button" class="mini" data-add>Add to bag</button></div>
+          </div>
+        </article>
+        <article class="item">
+          <div class="item-img"><img src="img/star-chain.jpg" alt="Starlight Layered Chain" loading="lazy" /></div>
+          <div class="item-body">
+            <p class="item-tag">Polished steel · Pearl accents</p>
+            <h3>Starlight Layered Chain</h3>
+            <p class="item-desc">A layered steel chain with beaded links, a pearl-toned bead and a hanging four-point star set with a single clear stone. Minimal and easy to wear daily.</p>
+            <div class="item-foot"><strong>$119</strong><button type="button" class="mini" data-add>Add to bag</button></div>
+          </div>
+        </article>
+        </div>
       </div>
     </section>
 
@@ -140,6 +204,12 @@
   </footer>
 
   <script>
+    document.querySelectorAll("[data-add]").forEach(function (b) {
+      b.addEventListener("click", function () {
+        b.textContent = "Added ✓";
+        setTimeout(function () { b.textContent = "Add to bag"; }, 1500);
+      });
+    });
     document.getElementById("add").addEventListener("click", function () {
       var b = this, t = b.firstChild;
       t.textContent = "Added to bag ";
